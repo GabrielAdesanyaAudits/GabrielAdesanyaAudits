@@ -66,7 +66,7 @@
 
 ## 🌐 Connect With Me
 
-- 🐦 Twitter: [@YourHandle](https://x.com/Gabitech7)
+- 🐦 Twitter: [@gabitech7](https://x.com/Gabitech7)
   
 - 📧 Email: gabicyber24@gmail.com
 
